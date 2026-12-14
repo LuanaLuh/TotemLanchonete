@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FormTotem/FormTotem.csproj" />
+  <Project Path="TotemLanchonete/TotemLanchonete.csproj" />
+</Solution>
