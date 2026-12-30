@@ -12,7 +12,7 @@ CREATE TABLE produto (
     id_produto INT AUTO_INCREMENT PRIMARY KEY,
     id_categoria INT NOT NULL,
     nome VARCHAR(100) NOT NULL,
-    descricao VARCHAR(255),
+    descricao VARCHAR(200),
     preco DECIMAL(10,2) NOT NULL,
     imagem LONGBLOB,
     FOREIGN KEY (id_categoria)
@@ -45,7 +45,6 @@ INSERT INTO categoria (nome) VALUES
 
 
 INSERT INTO produto (nome, descricao, preco, imagem, id_categoria) VALUES
-('X-Burger', 'Hambúrguer com queijo.', 22.90, NULL, 1),
 ('X-Bacon', 'Hambúrguer e queijo cheddar.', 25.90, NULL, 1),
 ('Batata Frita', 'Porção individual.', 12.50, NULL, 2),
 ('Refrigerante Lata', 'Lata 350ml bem gelada.', 6.50, NULL, 3),

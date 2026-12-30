@@ -48,7 +48,6 @@
             flpPedido = new FlowLayoutPanel();
             pnlLinhaPedido = new Panel();
             lblMeuPedido = new Label();
-            lblItens = new Label();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             pnlAreaProdutos.SuspendLayout();
@@ -195,7 +194,6 @@
             // 
             // pnlPedido
             // 
-            pnlPedido.Controls.Add(lblItens);
             pnlPedido.Controls.Add(btnFinalizarPedido);
             pnlPedido.Controls.Add(lblValorTotal);
             pnlPedido.Controls.Add(lblTextoTotal);
@@ -271,15 +269,6 @@
             lblMeuPedido.TabIndex = 0;
             lblMeuPedido.Text = "Seu pedido";
             // 
-            // lblItens
-            // 
-            lblItens.AutoSize = true;
-            lblItens.Location = new Point(373, 41);
-            lblItens.Name = "lblItens";
-            lblItens.Size = new Size(40, 20);
-            lblItens.TabIndex = 5;
-            lblItens.Text = "itens";
-            // 
             // FormTotem
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -325,6 +314,5 @@
         private Button btnAcompanhamentos;
         private Button btnBebidas;
         private Button btnSobremesas;
-        private Label lblItens;
     }
 }

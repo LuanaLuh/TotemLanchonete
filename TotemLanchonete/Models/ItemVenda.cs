@@ -1,10 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace TotemLanchonete.Models
+﻿namespace TotemLanchonete.Models
 {
-    internal class ItemVenda
+    public class ItemVenda
     {
+        public int ProdutoId { get; set; }
+        public string Nome { get; set; } = "";
+        public int Quantidade { get; set; }
+        public decimal ValorUnitario { get; set; }
+        public decimal Subtotal => Quantidade * ValorUnitario;
     }
 }

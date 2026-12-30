@@ -33,7 +33,9 @@
             btnAdicionar = new Button();
             lblPreco = new Label();
             lblDescricao = new Label();
+            nudQuantidade = new NumericUpDown();
             ((System.ComponentModel.ISupportInitialize)picProduto).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)nudQuantidade).BeginInit();
             SuspendLayout();
             // 
             // picProduto
@@ -92,20 +94,29 @@
             lblDescricao.Text = "Descrição do produto";
             lblDescricao.TextAlign = ContentAlignment.MiddleLeft;
             // 
+            // nudQuantidade
+            // 
+            nudQuantidade.Location = new Point(192, 210);
+            nudQuantidade.Name = "nudQuantidade";
+            nudQuantidade.Size = new Size(36, 27);
+            nudQuantidade.TabIndex = 7;
+            // 
             // ucCardProduto
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             BorderStyle = BorderStyle.FixedSingle;
+            Controls.Add(nudQuantidade);
             Controls.Add(lblDescricao);
             Controls.Add(lblPreco);
             Controls.Add(btnAdicionar);
             Controls.Add(lblNomeProduto);
             Controls.Add(picProduto);
             Name = "ucCardProduto";
-            Size = new Size(248, 298);
+            Size = new Size(244, 291);
             ((System.ComponentModel.ISupportInitialize)picProduto).EndInit();
+            ((System.ComponentModel.ISupportInitialize)nudQuantidade).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -117,5 +128,6 @@
         private Button btnAdicionar;
         private Label lblPreco;
         private Label lblDescricao;
+        private NumericUpDown nudQuantidade;
     }
 }

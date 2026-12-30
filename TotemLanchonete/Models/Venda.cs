@@ -1,10 +1,24 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.Text;
 
 namespace TotemLanchonete.Models
 {
-    internal class Venda
+    public class Venda
     {
+        public DateTime DataHora { get; set; }
+        public List<ItemVenda> Itens { get; set; } = new();
+
+        public decimal Total
+        {
+            get
+            {
+                decimal soma = 0;
+                foreach (ItemVenda item in Itens)
+                {
+                    soma += item.Subtotal;
+                }
+                return soma;
+            }
+        }
     }
 }

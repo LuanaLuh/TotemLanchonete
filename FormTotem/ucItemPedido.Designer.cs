@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            lblNomeIteem = new Label();
+            lblNomeItem = new Label();
             lblPrecoItem = new Label();
             btnDiminuir = new Button();
             btnAumentar = new Button();
@@ -36,16 +36,16 @@
             btnRemover = new Button();
             SuspendLayout();
             // 
-            // lblNomeIteem
+            // lblNomeItem
             // 
-            lblNomeIteem.AutoSize = true;
-            lblNomeIteem.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            lblNomeIteem.ForeColor = Color.FromArgb(24, 54, 83);
-            lblNomeIteem.Location = new Point(15, 17);
-            lblNomeIteem.Name = "lblNomeIteem";
-            lblNomeIteem.Size = new Size(149, 23);
-            lblNomeIteem.TabIndex = 0;
-            lblNomeIteem.Text = "Nome do produto";
+            lblNomeItem.AutoSize = true;
+            lblNomeItem.Font = new Font("Segoe UI", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblNomeItem.ForeColor = Color.FromArgb(24, 54, 83);
+            lblNomeItem.Location = new Point(15, 17);
+            lblNomeItem.Name = "lblNomeItem";
+            lblNomeItem.Size = new Size(149, 23);
+            lblNomeItem.TabIndex = 0;
+            lblNomeItem.Text = "Nome do produto";
             // 
             // lblPrecoItem
             // 
@@ -97,7 +97,7 @@
             lblQuantidade.Name = "lblQuantidade";
             lblQuantidade.Size = new Size(19, 23);
             lblQuantidade.TabIndex = 4;
-            lblQuantidade.Text = "1";
+            lblQuantidade.Text = "0";
             // 
             // btnRemover
             // 
@@ -124,16 +124,17 @@
             Controls.Add(btnAumentar);
             Controls.Add(btnDiminuir);
             Controls.Add(lblPrecoItem);
-            Controls.Add(lblNomeIteem);
+            Controls.Add(lblNomeItem);
             Name = "ucItemPedido";
             Size = new Size(325, 88);
+            
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private Label lblNomeIteem;
+        private Label lblNomeItem;
         private Label lblPrecoItem;
         private Button btnDiminuir;
         private Button btnAumentar;
